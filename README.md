@@ -4,7 +4,9 @@ Structural security and control risk assessment for protocols and bridges, as a 
 
 BridgeLens reads a protocol's public security or documentation page, extracts five facts as exact quotes, verifies each quote on the page, and computes LOW, MEDIUM or HIGH with a fixed point table. The language model never writes the verdict.
 
-Deployed address: not deployed yet.
+Deployed on GenLayer Studio at `0xd766F3ecd97254Cc5f3e11cd221b1e4a1B621dF8`.
+
+Explorer: https://explorer-studio.genlayer.com/address/0xd766F3ecd97254Cc5f3e11cd221b1e4a1B621dF8
 
 ## The five facts and the points
 
