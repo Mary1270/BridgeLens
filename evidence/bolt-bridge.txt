@@ -1,0 +1,9 @@
+Bolt Bridge - Security and Admin Controls
+
+Bolt Bridge is the second page of the compare pair.
+
+Audits: the bridge completed 1 independent audit.
+Bug bounty: there is no bug bounty.
+Timelock: admin actions wait behind a 12 hour timelock.
+Admin signers: admin rights sit in a 4-of-7 multisig.
+Upgradeability: the core contracts are immutable and cannot be upgraded.

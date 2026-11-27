@@ -1,0 +1,9 @@
+Zenith Bridge - Security and Admin Controls
+
+Zenith Bridge is a fast bridge run by a small team.
+
+Audits: the bridge has not been audited.
+Bug bounty: there is no bug bounty.
+Timelock: there is no timelock on admin actions.
+Admin signers: admin rights are held by a single EOA.
+Upgradeability: the contracts are upgradeable through an admin proxy.

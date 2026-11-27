@@ -1,0 +1,6 @@
+Ferro Bridge - Security update (draft)
+
+This draft was written without naming the page it would change.
+
+Audits: the bridge completed 5 independent audits.
+Bug bounty: the bug bounty pays up to $2,000,000 for critical findings.

@@ -1,0 +1,9 @@
+Quartz Bridge - Security and Admin Controls
+
+Quartz Bridge connects two application chains.
+
+Audits: the bridge completed 2 independent audits.
+Bug bounty: the bug bounty pays up to $100,000 for critical findings.
+Timelock: admin actions wait behind a 36 hour timelock.
+Admin signers: admin rights sit in a 2-of-3 multisig.
+Upgradeability: the core contracts are immutable and cannot be upgraded.

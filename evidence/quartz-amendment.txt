@@ -1,0 +1,5 @@
+Quartz Bridge - Amendment to the security page
+
+This amendment corrects the page at https://raw.githubusercontent.com/Mary1270/BridgeLens/main/evidence/quartz-bridge.txt
+
+Timelock: the timelock was removed, so there is no timelock on admin actions.

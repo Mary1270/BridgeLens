@@ -1,0 +1,9 @@
+Atlas Bridge - Security and Admin Controls
+
+Atlas Bridge is the first page of the compare pair.
+
+Audits: the bridge completed 2 independent audits.
+Bug bounty: the bug bounty pays up to $250,000 for critical findings.
+Timelock: every admin action waits behind a 48 hour timelock.
+Admin signers: admin rights sit in a 3-of-5 multisig.
+Upgradeability: the contracts are upgradeable through a transparent proxy.

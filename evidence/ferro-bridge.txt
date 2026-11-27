@@ -1,0 +1,9 @@
+Ferro Bridge - Security and Admin Controls
+
+Ferro Bridge relays messages and tokens between a rollup and its base chain.
+
+Audits: the bridge completed 1 independent audit.
+Bug bounty: the bug bounty pays up to $20,000 per finding.
+Timelock: admin actions wait behind a 24 hour timelock.
+Admin signers: admin rights sit in a 3-of-5 multisig.
+Upgradeability: the core contracts are immutable and cannot be upgraded.

@@ -1,0 +1,5 @@
+Ferro Bridge - Clarification of the security page
+
+This note clarifies the page at https://raw.githubusercontent.com/Mary1270/BridgeLens/main/evidence/ferro-bridge.txt
+
+Upgradeability: the core contracts sit behind an upgradeable proxy.

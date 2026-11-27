@@ -1,0 +1,9 @@
+Nimbus Bridge - Security and Admin Controls
+
+Nimbus Bridge moves wrapped assets between two chains.
+
+Audits: the bridge contracts completed 3 independent audits by separate firms.
+Bug bounty: the public bug bounty pays up to $1,000,000 for critical findings.
+Timelock: every admin action waits behind a 72 hour timelock.
+Admin signers: admin rights sit in a 5-of-9 multisig.
+Upgradeability: the core contracts are immutable and cannot be upgraded.
